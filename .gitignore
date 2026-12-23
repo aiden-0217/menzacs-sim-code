@@ -1,0 +1,12 @@
+# macOS and R session files
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+
+# outputs that the scripts regenerate
+prep/
+logs/
+figures/
+results/chunk_*.rds
+results/derivcheck_[0-9]*.rds
